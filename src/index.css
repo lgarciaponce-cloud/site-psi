@@ -371,3 +371,24 @@ mark.grifo {
   color: #d228a7;
   text-decoration: underline;
 }
+.artigo .artigo-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 1.5rem 0 2rem;
+}
+.artigo .artigo-ctas a {
+  text-decoration: none;
+}
+.artigo .artigo-ctas a.btn-primary {
+  color: #ffffff;
+}
+.artigo .artigo-ctas a.btn-secondary {
+  color: #8b4a7a;
+  background-color: #DCEDF8;
+  border-color: #badbde;
+}
+.artigo .artigo-ctas a.btn-secondary:hover {
+  background-color: #badbde;
+}
