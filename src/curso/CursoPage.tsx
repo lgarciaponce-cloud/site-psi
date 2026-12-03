@@ -1,6 +1,7 @@
 import React from "react";
 import { ShoppingCart, ArrowLeft, Quote } from "lucide-react";
 import { LINKS, TESTIMONIALS } from "../data";
+import ArtigosLista from "../artigos/ArtigosLista";
 
 // Página do curso Imersão Winnicottiana, pensada para busca (Google) e IAs:
 // respostas diretas no início de cada seção, tabelas e FAQ em texto.
@@ -177,6 +178,9 @@ export default function CursoPage() {
             </a>
             <a href="#faq" className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]">
               Perguntas
+            </a>
+            <a href="/artigos/" className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]">
+              Artigos
             </a>
             <a
               href="/"
@@ -553,6 +557,13 @@ export default function CursoPage() {
             />
           </div>
         </section>
+
+        <Section id="leia-tambem" title="Leia também" kicker="Artigos">
+          <p className="body-text mb-6">
+            Textos de Larissa Garcia Ponce que aprofundam temas trabalhados na Imersão.
+          </p>
+          <ArtigosLista />
+        </Section>
 
         <Section id="faq" title="Perguntas frequentes" bg="bg-[#ffffff]">
           <div className="space-y-6">
