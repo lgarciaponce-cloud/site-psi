@@ -386,4 +386,9 @@ mark.grifo {
 }
 .artigo .artigo-ctas a.btn-secondary {
   color: #8b4a7a;
+  background-color: #DCEDF8;
+  border-color: #badbde;
+}
+.artigo .artigo-ctas a.btn-secondary:hover {
+  background-color: #badbde;
 }
