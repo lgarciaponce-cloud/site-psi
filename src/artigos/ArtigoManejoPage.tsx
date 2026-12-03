@@ -31,6 +31,12 @@ export default function ArtigoManejoPage() {
               Imersão Winnicottiana
             </a>
             <a
+              href="/artigos/"
+              className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]"
+            >
+              Artigos
+            </a>
+            <a
               href="/"
               className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]"
             >

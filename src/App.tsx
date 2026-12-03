@@ -10,6 +10,7 @@ import { AreasAtuacao } from "./components/AreasAtuacao";
 import { Supervisao } from "./components/Supervisao";
 import { Psicanalise } from "./components/Psicanalise";
 import { Publicacoes } from "./components/Publicacoes";
+import { ArtigosHome } from "./components/ArtigosHome";
 import { ConteudoContinuo } from "./components/ConteudoContinuo";
 import { ImersaoDetalhes } from "./components/ImersaoDetalhes";
 import { Depoimentos } from "./components/Depoimentos";
@@ -34,6 +35,7 @@ export default function App() {
           <Supervisao />
           <Psicanalise />
           <Publicacoes />
+          <ArtigosHome />
           <ConteudoContinuo />
           <ImersaoDetalhes />
           <Depoimentos />

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { MonitorPlay, BookOpen, Users, HeartHandshake } from "lucide-react";
+import { MonitorPlay, BookOpen, Users, HeartHandshake, FileText } from "lucide-react";
 import { LINKS } from "../data";
 import { useImageManager } from "../context/ImageContext";
 
@@ -84,6 +84,15 @@ export const Header: React.FC = () => {
             >
               <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#c084b8] shrink-0" aria-hidden="true" />
               <span>Grupo de Estudos</span>
+            </a>
+
+            {/* 5. Artigos (Pílula suave, leva ao índice /artigos/) */}
+            <a
+              href="/artigos/"
+              className="w-auto inline-flex items-center justify-center gap-1 sm:gap-1.5 md:gap-2 px-3 sm:px-3.5 md:px-4 py-1.5 sm:py-2 rounded-full bg-[#ffffff] text-[#8b4a7a] border border-[#c084b8]/50 text-xs sm:text-[13px] md:text-sm font-medium whitespace-nowrap shadow-xs hover:bg-[#badbde]/40 hover:border-[#d228a7] hover:text-[#d228a7] hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 ease-in-out shrink-0 focus-visible:outline-2 focus-visible:outline-[#d228a7]"
+            >
+              <FileText className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#c084b8] shrink-0" aria-hidden="true" />
+              <span>Artigos</span>
             </a>
           </nav>
         </div>
