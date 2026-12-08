@@ -78,6 +78,11 @@ const DEPOIMENTOS: { nome: string; foto: string; texto: string }[] = [
     foto: "/supervisao/fernanda-alberici.jpg",
     texto: "Meu primeiro contato com a Larissa foi através de um curso sobre a Teoria do Amadurecimento Emocional de Winnicott. Depois do curso percebi uma mudança na minha visão da clínica e iniciei supervisão com ela! Sempre atenciosa aos detalhes, tem uma escuta muito sensível e tem me ajudado a amadurecer como terapeuta. Disponibiliza materiais complementando o que orienta em supervisão e não tenho dúvidas de como tenho evoluído com sua ajuda!",
   },
+  {
+    nome: "Pâmela Nakagawa",
+    foto: "/supervisao/pamela-nakagawa.jpg",
+    texto: "Sou psicóloga clínica há quase dois anos e nesse curto percurso sempre achei necessário ter supervisão! Faço supervisão com a Larissa desde março de 2023 e me surpreendeu positivamente como ela une a teoria com a prática clínica nos ajudando a pensar no melhor caminho para nós e para o paciente. Com a supervisão me sinto acolhida e segura para trazer dúvidas, anseios e inseguranças, que são normais nesse começo! A Larissa é uma excelente supervisora e muito competente naquilo que faz!",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
