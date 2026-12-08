@@ -9,12 +9,8 @@ const fotoSupervisao = "/larissa-sorrindo-escrevendo.jpg";
 
 export const FAQ: { q: string; a: string }[] = [
   {
-    q: "O que é a supervisão winnicottiana?",
-    a: "É a supervisão clínica orientada pela psicanálise de D. W. Winnicott e pela Teoria do Amadurecimento Emocional. Os casos são compreendidos a partir do amadurecimento do paciente e das condições ambientais de que ele dependeu, o que orienta o diagnóstico e o manejo clínico.",
-  },
-  {
-    q: "A supervisão é individual ou em grupo?",
-    a: "Larissa Garcia Ponce oferece as duas modalidades, individual e em grupo, ambas online.",
+    q: "Quais são as modalidades de supervisão?",
+    a: "Individual e em grupo, ambas online, pelo Zoom.",
   },
   {
     q: "Como funciona a supervisão em grupo?",
@@ -77,13 +73,14 @@ export default function SupervisaoPage() {
                 <span className="block curso-subtitulo">Supervisão clínica em Winnicott, individual e em grupo, online</span>
               </h1>
               <p className="body-text text-base md:text-lg mb-4">
-                A supervisão clínica com a psicanalista Larissa Garcia Ponce, doutora e mestre em Psicologia Clínica
-                pela PUC-SP, se dirige a psicólogos e psicanalistas que buscam aprofundar sua prática na{" "}
-                <mark className="grifo">compreensão dos casos</mark>, no <mark className="grifo">manejo de situações complexas</mark> e no
-                desenvolvimento de uma <mark className="grifo">escuta sensível e autêntica</mark>, a partir da psicanálise de D. W. Winnicott.
+                A supervisão clínica conduzida pela <mark className="grifo">Dra. Larissa Garcia Ponce</mark>, doutora e mestre em Psicologia
+                Clínica pela PUC-SP, é orientada pela <mark className="grifo">psicanálise</mark>, com foco na{" "}
+                <mark className="grifo">psicanálise winnicottiana</mark>, e pelo <mark className="grifo">pensamento psicodinâmico</mark>. Dirige-se a
+                psicólogos e psicanalistas que buscam aprofundar sua prática na compreensão dos casos, no manejo de
+                situações complexas e no desenvolvimento de uma escuta sensível e autêntica.
               </p>
               <p className="body-text mb-7">
-                Atendimento <mark className="grifo">individual e em grupo</mark>, sempre <mark className="grifo">online, pelo Zoom</mark>.
+                Modalidades de supervisão: <mark className="grifo">individual e em grupo</mark>, online, pelo Zoom.
               </p>
               <a
                 href={LINKS.whatsappSupervisao}
