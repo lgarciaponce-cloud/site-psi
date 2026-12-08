@@ -47,7 +47,7 @@ export const FAQ: { q: string; a: string }[] = [
     a: "A tarefa interpretativa na perspectiva winnicottiana é trabalhada nos encontros imersivos, a partir de casos ilustrativos e de exercícios de construção de intervenções, junto com as modalidades diferenciadas de intervenção e as formas de comunicação e de não comunicação descritas por Winnicott (1963).",
   },
   {
-    q: "O curso serve para quem está começando na clínica?",
+    q: "Este curso de Winnicott serve para quem está começando na clínica?",
     a: "Sim. A sequência das aulas parte dos fundamentos da Teoria do Amadurecimento e chega ao manejo, o que permite a quem está iniciando a prática clínica, ou a orientação winnicottiana, organizar o pensamento clínico desde a base. Quem já conhece a obra encontra na articulação entre teoria, diagnóstico e técnica um apoio para a leitura de pacientes de difícil acesso e de quadros graves.",
   },
   {
@@ -199,6 +199,7 @@ export default function CursoPage() {
           <div className="max-w-[1120px] mx-auto grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-8 md:gap-12 items-center">
             <div>
               <h1 id="curso-h1" className="curso-titulo mb-4">
+                <span className="block curso-subtitulo mb-2">Curso de Winnicott online</span>
                 Imersão Winnicottiana
                 <span className="block curso-subtitulo">Criando-Encontrando a Teoria e a Clínica</span>
               </h1>
@@ -206,7 +207,7 @@ export default function CursoPage() {
                 Curso de Psicanálise Winnicottiana: amadurecimento, diagnóstico e manejo clínico
               </p>
               <p className="body-text text-base md:text-lg mb-4">
-                A Imersão Winnicottiana é um curso online conduzido pela psicanalista Larissa Garcia Ponce, doutora e
+                A Imersão Winnicottiana é um curso de Winnicott online, conduzido pela psicanalista Larissa Garcia Ponce, doutora e
                 mestre em Psicologia Clínica pela PUC-SP, que percorre a obra de D. W. Winnicott em três frentes
                 articuladas: <mark className="grifo">a Teoria do Amadurecimento Emocional</mark>, <mark className="grifo">os pressupostos winnicottianos da técnica, do
                 diagnóstico e da nosografia</mark> e <mark className="grifo">o manejo clínico</mark>, examinado em encontros imersivos nos quais a técnica é
