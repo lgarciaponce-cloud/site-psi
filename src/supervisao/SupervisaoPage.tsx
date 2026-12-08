@@ -80,6 +80,23 @@ const DEPOIMENTOS: { nome: string; foto: string; texto: string }[] = [
   },
 ];
 
+// Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
+// sem rostos de outros participantes. O alt transcreve o texto de cada story.
+const STORIES: { arquivo: string; w: number; h: number; autor: string; alt: string }[] = [
+  { arquivo: "borderline-psi", w: 720, h: 1280, autor: "borderline_psi", alt: "É sobre estudar com afeto. Algumas supervisões continuam reverberando mesmo depois da chamada acabar… Supervisão que marcou minha vida pra sempre. Muito obrigada @larissaponcepsi" },
+  { arquivo: "psi-amandamoralez", w: 720, h: 1280, autor: "psi.amandamoralez", alt: "Supervisão de casos com @larissaponcepsi. A supervisão é um dos pilares fundamentais na atuação do psicólogo, é nesse espaço que podemos aprofundar em casos que precisam de maior atenção para um direcionamento clínico de qualidade e ético." },
+  { arquivo: "oipsicarol", w: 720, h: 890, autor: "oipsicarol", alt: "Manhã de quinta com Supervisão em Grupo. Nada como um espaço suficientemente bom de trocas, acolhimento, teoria e novas percepções de caso que a @larissaponcepsi nos proporciona." },
+  { arquivo: "thatila-psi", w: 720, h: 1280, autor: "thatila.psi", alt: "Manhã de atendimentos on-line e supervisão clínica winnicottiana @larissaponcepsi. “Se o paciente não precisa de análise então faço alguma outra coisa” - Winnicott" },
+  { arquivo: "veronicavsued-psic", w: 720, h: 1287, autor: "veronicavsued_psic", alt: "Mais um dia de supervisão winnicottiana por aqui… paciente fala, a gente escuta, interpreta… e no final descobre que quem precisava elaborar era a gente. Entre holding e umas boas dúvidas existenciais, seguimos sustentando, inclusive a nossa própria cabeça às vezes rs. Obrigada @larissaponcepsi por ser suficientemente boa" },
+  { arquivo: "psic-adrianaoliveira", w: 720, h: 1280, autor: "psic.adrianaoliveira", alt: "Dia produtivo: Atendimentos (Brasil/Malta), Supervisão @larissaponcepsi, Reunião, Estudo. Porque cuidar de cada paciente exige uma técnica e uma presença diferente" },
+  { arquivo: "camilamolina-psi", w: 720, h: 1277, autor: "camilamolina.psi", alt: "Hoje foi dia de supervisão clínica em grupo! @larissaponcepsi" },
+  { arquivo: "barbaraangeli-psi", w: 720, h: 1277, autor: "barbaraangeli.psi", alt: "O dia hoje começou com supervisão de caso. As trocas são tão ricas e essenciais para o nosso trabalho. Obrigada pela parceria @larissaponcepsi" },
+  { arquivo: "psilarabalera", w: 720, h: 1000, autor: "psilarabalera", alt: "E de manhã teve grupo de supervisão com a diva @larissaponcepsi" },
+  { arquivo: "psicologa-marianaalves", w: 720, h: 1272, autor: "psicologa.marianaalves", alt: "Supervisão clínica dos atendimentos @larissaponcepsi. Tempo precioso de transformações" },
+  { arquivo: "emillyizapsi", w: 720, h: 1277, autor: "emillyizapsi", alt: "Manhã de supervisão com a @larissaponcepsi, sempre incrível, mas a de hoje…" },
+  { arquivo: "psicovaneila", w: 720, h: 1280, autor: "psicovaneila", alt: "Por aqui seguimos: 17:00 grupo @larissaponcepsi, 18:30 paciente online, 19:30 paciente online" },
+];
+
 export default function SupervisaoPage() {
   return (
     <div className="antialiased bg-[#f7e9e0] text-[#333333] min-h-screen">
@@ -265,6 +282,28 @@ export default function SupervisaoPage() {
                     />
                     <span>{d.nome}</span>
                   </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="nas-palavras" className="section-padding bg-[#f7e9e0]" aria-labelledby="nas-palavras-h">
+          <div className="max-w-[1120px] mx-auto">
+            <h2 id="nas-palavras-h" className="heading-h2 text-center mb-3">Nas palavras de quem participa</h2>
+            <p className="body-text text-center mb-8">Stories publicados por supervisionandos no Instagram.</p>
+            <div className="columns-2 md:columns-3 lg:columns-4 gap-4">
+              {STORIES.map((st) => (
+                <figure key={st.arquivo} className="mb-4 break-inside-avoid">
+                  <img
+                    src={`/supervisao/stories/${st.arquivo}.jpg`}
+                    alt={`Story de @${st.autor}: ${st.alt}`}
+                    width={st.w}
+                    height={st.h}
+                    loading="lazy"
+                    className="w-full h-auto rounded-[12px] shadow-sm border border-[#badbde]"
+                  />
+                  <figcaption className="mt-1.5 text-sm font-semibold text-[#8b4a7a]">@{st.autor}</figcaption>
                 </figure>
               ))}
             </div>
