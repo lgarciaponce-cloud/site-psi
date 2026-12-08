@@ -1,8 +1,7 @@
 import React from "react";
 import { ArrowLeft, MessageCircle } from "lucide-react";
 import { LINKS } from "../data";
-// Mesma foto da seção de supervisão da home (data.ts: photoSupervisao).
-const coracaoImg = "/larissa_coracao.jpg";
+const fotoSupervisao = "/larissa-sorrindo-escrevendo.jpg";
 
 // Página de supervisão winnicottiana, pensada para busca (Google) e IAs.
 // O FAQ é repetido como JSON-LD em supervisao-winnicottiana/index.html:
@@ -97,10 +96,10 @@ export default function SupervisaoPage() {
               </a>
             </div>
             <img
-              src={coracaoImg}
-              alt="Larissa Ponce acolhedora com almofada de coração em orientação e supervisão clínica"
-              width={500}
-              height={750}
+              src={fotoSupervisao}
+              alt="Larissa Garcia Ponce sorrindo e escrevendo em um caderno, à mesa com livros de D. W. Winnicott"
+              width={900}
+              height={1200}
               className="w-full max-w-[360px] mx-auto rounded-[16px] border-4 border-[#ffffff] shadow-md object-cover"
             />
           </div>
