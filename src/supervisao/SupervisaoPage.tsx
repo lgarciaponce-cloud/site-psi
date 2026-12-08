@@ -123,7 +123,7 @@ export default function SupervisaoPage() {
             <div>
               <h1 id="sup-h1" className="curso-titulo mb-4">
                 Supervisão winnicottiana
-                <span className="block curso-subtitulo">Supervisão clínica em Winnicott, individual e em grupo, online</span>
+                <span className="block curso-subtitulo">Supervisão clínica de orientação winnicottiana, individual e em grupo, online</span>
               </h1>
               <p className="body-text text-base md:text-lg mb-4">
                 A supervisão clínica conduzida pela <mark className="grifo">Dra. Larissa Garcia Ponce</mark>, doutora e mestre em Psicologia
