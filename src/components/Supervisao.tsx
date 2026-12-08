@@ -91,6 +91,14 @@ export const Supervisao: React.FC = () => {
               <MessageCircle className="w-5 h-5 shrink-0" aria-hidden="true" />
               <span>INFORMAÇÕES E AGENDAMENTO</span>
             </a>
+            <p className="mt-4">
+              <a
+                href="/supervisao-winnicottiana/"
+                className="text-[#8b4a7a] font-semibold underline hover:text-[#d228a7]"
+              >
+                Veja como funciona a supervisão winnicottiana
+              </a>
+            </p>
           </div>
 
 
