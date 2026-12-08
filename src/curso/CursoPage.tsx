@@ -64,7 +64,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Quem conduz o curso?",
-    a: "Larissa Garcia Ponce, psicóloga (CRP 08/24725) formada pela UNESP, mestre e doutora em Psicologia Clínica pela PUC-SP e psicanalista winnicottiana filiada ao IBPW e à IWA. Tem mais de 15 anos de prática clínica, há mais de uma década atua como docente e supervisora clínica e leciona na pós-graduação da EPPM e da PUC-PR.",
+    a: "Larissa Garcia Ponce, psicóloga (CRP 08/24725) formada pela UNESP, doutora e mestre em Psicologia Clínica pela PUC-SP e psicanalista winnicottiana filiada ao IBPW e à IWA. Tem mais de 15 anos de prática clínica, há mais de uma década atua como docente e supervisora clínica e leciona na pós-graduação da EPPM e da PUC-PR.",
   },
   {
     q: "A Imersão é uma formação em psicanálise?",
@@ -243,7 +243,7 @@ export default function CursoPage() {
                   ["Encontros imersivos", "6 horas, em três encontros de 2 horas, com casos ilustrativos e exercícios clínicos"],
                   ["Acesso", "8 meses após a compra"],
                   ["Certificado", "Sim"],
-                  ["Docente", "Larissa Garcia Ponce, psicóloga (CRP 08/24725), mestre e doutora em Psicologia Clínica (PUC-SP)"],
+                  ["Docente", "Larissa Garcia Ponce, psicóloga (CRP 08/24725), doutora e mestre em Psicologia Clínica (PUC-SP)"],
                   ["Investimento", "R$ 1.080,00 à vista ou 12x de R$ 111,70"],
                 ].map(([k, v]) => (
                   <tr key={k}>
@@ -408,7 +408,7 @@ export default function CursoPage() {
             />
             <div className="space-y-4 body-text">
               <p>
-                Larissa Garcia Ponce é psicóloga formada pela UNESP (CRP 08/24725), <mark className="grifo">mestre e doutora em Psicologia
+                Larissa Garcia Ponce é psicóloga formada pela UNESP (CRP 08/24725), <mark className="grifo">doutora e mestre em Psicologia
                 Clínica pela PUC-SP</mark> e psicanalista winnicottiana filiada ao IBPW e à IWA. Atua há <mark className="grifo">mais de 15 anos</mark> na
                 clínica com adolescentes, adultos e idosos. No mestrado, estudou os cuidados oferecidos a crianças e
                 adolescentes em acolhimento institucional e, no doutorado, as estratégias e os desafios da psicoterapia
