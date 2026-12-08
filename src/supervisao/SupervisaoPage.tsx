@@ -30,6 +30,51 @@ export const FAQ: { q: string; a: string }[] = [
   },
 ];
 
+// Depoimentos de supervisionandos, transcritos do destaque "Supervisão" do
+// Instagram (@larissaponcepsi), com correção apenas de erros de digitação.
+const DEPOIMENTOS: { nome: string; texto: string }[] = [
+  {
+    nome: "Amanda Lívia",
+    texto: "Oi Lari, boa noite! Gostaria de retornar a você sobre o efeito da supervisão com ênfase em Winnicott nos meus atendimentos. O encontro ampliou meu olhar e lançou luz a pontes que necessitavam serem trabalhados na contratransferência, dessa forma, foi possível abrir brechas nas sessões para o espontâneo e o novo surgirem, agradeço! E até a próxima supervisão.",
+  },
+  {
+    nome: "Amanda Amancio",
+    texto: "As supervisões fazem diferença significativa na minha prática profissional e a Larissa, com seu domínio da teoria e técnica Winnicottiana, de forma acolhedora, responsável e acessível tem me auxiliado muito; ampliando meu olhar acerca dos casos e trazendo segurança diante dos desafios e dificuldades da prática clínica. Recomendo muito o trabalho dela!",
+  },
+  {
+    nome: "Veronica Sued",
+    texto: "As supervisões com a Dra. Larissa me possibilitam trazer novas explorações de hipóteses e manejos sobre os casos discutidos, e tem me ajudado bastante no dia a dia da clínica! Fora a excelente didática que preciso ressaltar aqui, articulando sempre teoria e prática, isso faz toda a diferença! Feliz por participar das supervisões, e que muitos possam ter este privilégio de tê-la como supervisora!",
+  },
+  {
+    nome: "Amanda C. Rodrigues",
+    texto: "Faço supervisão com a Larissa desde 2019, assim que comecei atuar em clínica particular. As supervisões sempre repletas de espontaneidade e conteúdo. Atualmente trabalho com demandas complexas de saúde mental no SUS e através das supervisões e orientações me sinto mais segura, além de ampliar meu olhar para as possibilidades de manejo. Me sinto muito à vontade para relatar os casos clínicos! Excelente profissional, indico para os colegas psis com toda certeza!",
+  },
+  {
+    nome: "Amabili Raniero",
+    texto: "Cheguei um pouco resistente ao grupo por ter tido uma experiência anterior desagradável, mas o grupo se mostrou completamente diferente. Você é muito didática e acolhedora. Cada supervisão é uma aula maravilhosa. Agradeço a oportunidade de ter você para orientar meu trabalho no consultório, me sinto muito amparada. Você é muito disponível em todos os sentidos e isso faz total diferença. Parabéns pela profissional que você é, é realmente uma inspiração.",
+  },
+  {
+    nome: "Lidiane Coutinho",
+    texto: "O processo de supervisão com a professora Larissa é muito construtivo e dinâmico possibilitando ao supervisionado aprimoramento em cada caso da teoria e técnica winnicottiana. Considero uma supervisão muito completa e a professora/supervisora Larissa demonstra domínio e responsabilidade, trazendo reflexões pertinentes para entender o funcionamento dos pacientes nas supervisões.",
+  },
+  {
+    nome: "Maria F. Pitarelo",
+    texto: "A supervisão se tornou essencial na minha prática clínica. A Larissa é didática, acolhedora e tem o domínio sobre a teoria de Winnicott. Com o auxílio dela, consigo enxergar a teoria dentro da prática, perceber melhor as minúcias e aprender questões mais complexas referentes à personalidade dos pacientes, ligadas ao processo de amadurecimento, podendo intervir e manejar da forma correta. E por ser em grupo, enriquece ainda mais pois também aprendo com os casos das colegas.",
+  },
+  {
+    nome: "Juliana Lorente",
+    texto: "Faço supervisão com a Larissa há aproximadamente 1 ano. Os encontros acontecem tanto em grupo quanto individual e em todos são repletos de conteúdo que embasam meus casos e fazem com que eu consiga colocar luz a cada um deles. Ela é acolhedora e espontânea, o que contribui para a discussão dos casos, sempre com ética e comprometimento.",
+  },
+  {
+    nome: "Regina Tuller",
+    texto: "Comecei a supervisão com a Lari assim que iniciei minha caminhada na clínica e a cada atendimento que faço, percebo o quanto aprendo com ela. Desde o início me senti muito acolhida e confortável para compartilhar casos e isso se deve ao jeito empático e cuidadoso com o qual ela nos recebe. O formato que ela trabalha a supervisão combinando aspectos teóricos e práticos dos casos traz segurança para a atuação na clínica, por isso, recomendo muito essa profissional incrível.",
+  },
+  {
+    nome: "Fernanda Alberici",
+    texto: "Meu primeiro contato com a Larissa foi através de um curso sobre a Teoria do Amadurecimento Emocional de Winnicott. Depois do curso percebi uma mudança na minha visão da clínica e iniciei supervisão com ela! Sempre atenciosa aos detalhes, tem uma escuta muito sensível e tem me ajudado a amadurecer como terapeuta. Disponibiliza materiais complementando o que orienta em supervisão e não tenho dúvidas de como tenho evoluído com sua ajuda!",
+  },
+];
+
 export default function SupervisaoPage() {
   return (
     <div className="antialiased bg-[#f7e9e0] text-[#333333] min-h-screen">
@@ -49,6 +94,9 @@ export default function SupervisaoPage() {
           <nav aria-label="Seções da página" className="flex items-center gap-4">
             <a href="#como-funciona" className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]">
               Como funciona
+            </a>
+            <a href="#depoimentos" className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]">
+              Depoimentos
             </a>
             <a href="#faq" className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]">
               Perguntas
@@ -192,6 +240,20 @@ export default function SupervisaoPage() {
               </a>
               .
             </p>
+          </div>
+        </section>
+
+        <section id="depoimentos" className="section-padding bg-[#c5e6e8]" aria-labelledby="depoimentos-h">
+          <div className="max-w-[1120px] mx-auto">
+            <h2 id="depoimentos-h" className="heading-h2 text-center mb-8">Depoimentos de supervisionandos</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {DEPOIMENTOS.map((d) => (
+                <figure key={d.nome} className="bg-[#ffffff] rounded-[12px] border border-[#badbde] p-6 shadow-xs">
+                  <blockquote className="body-text italic">“{d.texto}”</blockquote>
+                  <figcaption className="mt-4 font-semibold text-[#8b4a7a]">{d.nome}</figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
         </section>
 
