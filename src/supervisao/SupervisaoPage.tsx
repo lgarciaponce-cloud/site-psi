@@ -26,7 +26,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Quem conduz a supervisão?",
-    a: "Larissa Garcia Ponce, psicóloga (CRP 08/24725), mestre e doutora em Psicologia Clínica pela PUC-SP e psicanalista winnicottiana filiada ao IBPW e à IWA. Há mais de dez anos realiza supervisão clínica individual e em grupo e já acompanhou mais de 120 profissionais.",
+    a: "Larissa Garcia Ponce, psicóloga (CRP 08/24725), doutora e mestre em Psicologia Clínica pela PUC-SP e psicanalista winnicottiana filiada ao IBPW e à IWA. Há mais de dez anos realiza supervisão clínica individual e em grupo e já acompanhou mais de 120 profissionais.",
   },
 ];
 
@@ -270,7 +270,7 @@ export default function SupervisaoPage() {
           <div className="max-w-[880px] mx-auto body-text space-y-4">
             <h2 id="supervisora-h" className="heading-h2 mb-2">Quem conduz: Profa. Dra. Larissa Garcia Ponce</h2>
             <p>
-              Larissa Garcia Ponce é psicóloga formada pela UNESP (CRP 08/24725), <mark className="grifo">mestre e doutora em Psicologia
+              Larissa Garcia Ponce é psicóloga formada pela UNESP (CRP 08/24725), <mark className="grifo">doutora e mestre em Psicologia
               Clínica pela PUC-SP</mark> e psicanalista winnicottiana filiada ao IBPW e à IWA. Há <mark className="grifo">mais de dez anos</mark>{" "}
               realiza supervisão clínica individual e em grupo, tendo acompanhado <mark className="grifo">mais de 120 profissionais</mark> no
               atendimento de crianças, adolescentes, adultos e quadros graves. Na supervisão, dedica atenção ao
