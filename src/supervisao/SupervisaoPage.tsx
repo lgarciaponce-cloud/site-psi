@@ -86,9 +86,26 @@ const DEPOIMENTOS: { nome: string; foto: string; texto: string }[] = [
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
-// sem rostos de outros participantes. O alt transcreve o texto de cada story.
+// e creditados pelo @ de quem postou. O alt transcreve o texto de cada story.
 const STORIES: { arquivo: string; w: number; h: number; autor: string; alt: string }[] = [
   { arquivo: "borderline-psi", w: 720, h: 1280, autor: "borderline_psi", alt: "É sobre estudar com afeto. Algumas supervisões continuam reverberando mesmo depois da chamada acabar… Supervisão que marcou minha vida pra sempre. Muito obrigada @larissaponcepsi" },
+  { arquivo: "psic-adrianaoliveira-2", w: 720, h: 1282, autor: "psic.adrianaoliveira", alt: "Thank you! Dia de supervisão porque o cuidado com o paciente vai além do estudo… @larissaponcepsi. Sempre com colocações importantes para o seguimento e cuidado do caso" },
+  { arquivo: "oipsicarol-2", w: 720, h: 1285, autor: "oipsicarol", alt: "Sou muito grata por esse grupo e por ter não só uma supervisora, mas uma facilitadora acolhedora, empática e humana. Tantas trocas valiosas e um lugar seguro de construção. Muito obrigada @larissaponcepsi" },
+  { arquivo: "psikesiasimeao-jornada", w: 720, h: 1370, autor: "psikesiasimeao", alt: "Resposta de @larissaponcepsi: Que alegria acompanhar você nesta jornada! Story de psikesiasimeao: hoje é dia do psicólogo e me peguei pensando no quanto é revolucionário estar em coletivo…" },
+  { arquivo: "psicologa-marianaalves-2", w: 720, h: 1062, autor: "psicologa.marianaalves", alt: "Supervisão clínica dos atendimentos. Como é bom ter com quem dividir, aprender, sustentar e suportar todos nossos anseios dos processos. @larissaponcepsi" },
+  { arquivo: "veronicasuedlisboa-psic", w: 720, h: 1285, autor: "veronicasuedlisboa_psic", alt: "Thank you. Último dia de supervisão do ano. @larissaponcepsi obrigada por toda paciência e dedicação que sempre oferece nesse processo de supervisão. A cada encontro, podemos vivenciar o que significa ser um “facilitador” no processo do outro. Grata por todos aprendizados. E obrigada meninas pelo vínculo (atrás da telinha) e por todas as trocas!" },
+  { arquivo: "isaalves-psi", w: 720, h: 1275, autor: "isaalves.psi", alt: "Bom dia com supervisão clínica, ampliando meu olhar & repertório, sendo um dos cuidados com quem acompanho" },
+  { arquivo: "eppmpr", w: 720, h: 1285, autor: "eppmpr", alt: "Dia de supervisão clínica. Turma do 2º ano da Pós-graduação. Com a @larissaponcepsi" },
+  { arquivo: "kleiadutra", w: 720, h: 1240, autor: "kleiadutra", alt: "Histórias tomando forma e compreensão! @eppmpr" },
+  { arquivo: "psi-mayararibeiro", w: 720, h: 1285, autor: "psi.mayararibeiro", alt: "Que experiência. Dia de supervisão clínica. Turma do 2º ano da Pós-graduação. Com a @larissaponcepsi" },
+  { arquivo: "thatila-psi-2", w: 720, h: 1275, autor: "thatila.psi", alt: "3 de fev. de 2026. Mais uma supervisão suficientemente boa pra conta. @larissaponcepsi" },
+  { arquivo: "psikesiasimeao", w: 720, h: 1275, autor: "psikesiasimeao", alt: "Dia de supervisão de caso com a melhor @larissaponcepsi" },
+  { arquivo: "veronicavsued-psic-2", w: 720, h: 1275, autor: "veronicavsued_psic", alt: "Nosso espaço para cuidar da clínica, sustentar as nossas dúvidas e continuar pensando. @larissaponcepsi" },
+  { arquivo: "emillyizapsi-2", w: 720, h: 1272, autor: "emillyizapsi", alt: "Bom dia, sexta-feira, com supervisão em grupo por aqui. @larissaponcepsi" },
+  { arquivo: "psilarabalera-2", w: 720, h: 1271, autor: "psilarabalera", alt: "Hoje teve grupo de supervisão com a @larissaponcepsi" },
+  { arquivo: "aryanepenteado-psi", w: 720, h: 1275, autor: "aryanepenteado.psi", alt: "Cansadas, mas estudiosas! @larissaponcepsi arrasando em mais um curso incrível" },
+  { arquivo: "psikesiasimeao-2", w: 720, h: 1275, autor: "psikesiasimeao", alt: "Seguimos aqui aprendendo e refinando a escuta clínica com a @larissaponcepsi" },
+  { arquivo: "veronicavsued-psic-3", w: 720, h: 1282, autor: "veronicavsued_psic", alt: "Supervisão nossa de cada dia, porque a clínica também se faz pensando, repensando e às vezes pensando mais uma vez!" },
   { arquivo: "psi-amandamoralez", w: 720, h: 1280, autor: "psi.amandamoralez", alt: "Supervisão de casos com @larissaponcepsi. A supervisão é um dos pilares fundamentais na atuação do psicólogo, é nesse espaço que podemos aprofundar em casos que precisam de maior atenção para um direcionamento clínico de qualidade e ético." },
   { arquivo: "oipsicarol", w: 720, h: 890, autor: "oipsicarol", alt: "Manhã de quinta com Supervisão em Grupo. Nada como um espaço suficientemente bom de trocas, acolhimento, teoria e novas percepções de caso que a @larissaponcepsi nos proporciona." },
   { arquivo: "thatila-psi", w: 720, h: 1280, autor: "thatila.psi", alt: "Manhã de atendimentos on-line e supervisão clínica winnicottiana @larissaponcepsi. “Se o paciente não precisa de análise então faço alguma outra coisa” - Winnicott" },
@@ -296,7 +313,7 @@ export default function SupervisaoPage() {
         <section id="nas-palavras" className="section-padding bg-[#f7e9e0]" aria-labelledby="nas-palavras-h">
           <div className="max-w-[1120px] mx-auto">
             <h2 id="nas-palavras-h" className="heading-h2 text-center mb-3">Nas palavras de quem participa</h2>
-            <p className="body-text text-center mb-8">Stories publicados por supervisionandos no Instagram.</p>
+            <p className="body-text text-center mb-8">Stories publicados no Instagram por supervisionandos e alunos.</p>
             <div className="columns-2 md:columns-3 lg:columns-4 gap-4">
               {STORIES.map((st) => (
                 <figure key={st.arquivo} className="mb-4 break-inside-avoid">
