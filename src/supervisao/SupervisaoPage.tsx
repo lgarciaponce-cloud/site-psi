@@ -74,6 +74,11 @@ const DEPOIMENTOS: { nome: string; foto: string; texto: string }[] = [
     texto: "Faço supervisão com a Larissa há aproximadamente 1 ano. Os encontros acontecem tanto em grupo quanto individual e em todos são repletos de conteúdo que embasam meus casos e fazem com que eu consiga colocar luz a cada um deles. Ela é acolhedora e espontânea, o que contribui para a discussão dos casos, sempre com ética e comprometimento.",
   },
   {
+    nome: "Vaneila Buaszik",
+    foto: "/supervisao/vaneila-buaszik.jpg",
+    texto: "A Lari é uma profissional extremamente ética, humana e acessível. Faço parte do grupo de supervisão há mais de um ano e esse espaço enriquece e amplia minha prática clínica. Além disso, por ser uma pessoa muito acolhedora, fico à vontade para compartilhar meu trabalho. Só tenho a agradecer o suporte cuidadoso e as contribuições, especialmente nos casos mais desafiadores.",
+  },
+  {
     nome: "Fernanda Alberici",
     foto: "/supervisao/fernanda-alberici.jpg",
     texto: "Meu primeiro contato com a Larissa foi através de um curso sobre a Teoria do Amadurecimento Emocional de Winnicott. Depois do curso percebi uma mudança na minha visão da clínica e iniciei supervisão com ela! Sempre atenciosa aos detalhes, tem uma escuta muito sensível e tem me ajudado a amadurecer como terapeuta. Disponibiliza materiais complementando o que orienta em supervisão e não tenho dúvidas de como tenho evoluído com sua ajuda!",
