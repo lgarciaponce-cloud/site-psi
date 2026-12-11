@@ -32,7 +32,7 @@ export const FAQ: { q: string; a: string }[] = [
 
 // Depoimentos de supervisionandos, transcritos do destaque "Supervisão" do
 // Instagram (@larissaponcepsi), com correção apenas de erros de digitação.
-const DEPOIMENTOS: { nome: string; foto: string; texto: string }[] = [
+const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: string }[] = [
   {
     nome: "Amanda Lívia",
     foto: "/supervisao/amanda-livia.jpg",
@@ -87,6 +87,12 @@ const DEPOIMENTOS: { nome: string; foto: string; texto: string }[] = [
     nome: "Pâmela Nakagawa",
     foto: "/supervisao/pamela-nakagawa.jpg",
     texto: "Sou psicóloga clínica há quase dois anos e nesse curto percurso sempre achei necessário ter supervisão! Faço supervisão com a Larissa desde março de 2023 e me surpreendeu positivamente como ela une a teoria com a prática clínica nos ajudando a pensar no melhor caminho para nós e para o paciente. Com a supervisão me sinto acolhida e segura para trazer dúvidas, anseios e inseguranças, que são normais nesse começo! A Larissa é uma excelente supervisora e muito competente naquilo que faz!",
+  },
+  {
+    nome: "Gabriela de Deus Nunes",
+    descricao: "Psicóloga e Psicanalista",
+    foto: "/supervisao/gabriela-de-deus-nunes.jpg",
+    texto: "A supervisão tem sido um espaço tão importante no meu percurso na clínica!\n\nSaio de cada encontro com novas reflexões, aprendizados e, principalmente, com um olhar mais sensível e aprofundado sobre aquilo que acontece no processo terapêutico. É muito especial poder contar com uma supervisora tão competente teoricamente e com prática de anos, que nos ajuda a sustentar as dúvidas, construir possibilidades e novos caminhos diante dos desafios da clínica.\n\nSou muito grata por essa troca e por tudo que esse espaço tem contribuído para minha prática!",
   },
 ];
 
@@ -298,7 +304,7 @@ export default function SupervisaoPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {DEPOIMENTOS.map((d) => (
                 <figure key={d.nome} className="bg-[#ffffff] rounded-[12px] border border-[#badbde] p-6 shadow-xs">
-                  <blockquote className="body-text italic">“{d.texto}”</blockquote>
+                  <blockquote className="body-text italic whitespace-pre-line">“{d.texto}”</blockquote>
                   <figcaption className="mt-4 flex items-center gap-3 font-semibold text-[#8b4a7a]">
                     <img
                       src={d.foto}
@@ -307,7 +313,12 @@ export default function SupervisaoPage() {
                       height={56}
                       className="w-14 h-14 rounded-full object-cover border-2 border-[#e8b4ca] shrink-0"
                     />
-                    <span>{d.nome}</span>
+                    <span>
+                      {d.nome}
+                      {d.descricao && (
+                        <span className="block text-sm font-normal text-[#5a5a5a]">{d.descricao}</span>
+                      )}
+                    </span>
                   </figcaption>
                 </figure>
               ))}
