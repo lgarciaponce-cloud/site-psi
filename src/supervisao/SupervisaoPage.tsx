@@ -35,56 +35,67 @@ export const FAQ: { q: string; a: string }[] = [
 const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: string }[] = [
   {
     nome: "Amanda Lívia",
+    descricao: "Psicóloga",
     foto: "/supervisao/amanda-livia.jpg",
     texto: "Oi Lari, boa noite! Gostaria de retornar a você sobre o efeito da supervisão com ênfase em Winnicott nos meus atendimentos. O encontro ampliou meu olhar e lançou luz a pontes que necessitavam serem trabalhados na contratransferência, dessa forma, foi possível abrir brechas nas sessões para o espontâneo e o novo surgirem, agradeço! E até a próxima supervisão.",
   },
   {
     nome: "Amanda Amancio",
+    descricao: "Psicóloga",
     foto: "/supervisao/amanda-amancio.jpg",
     texto: "As supervisões fazem diferença significativa na minha prática profissional e a Larissa, com seu domínio da teoria e técnica Winnicottiana, de forma acolhedora, responsável e acessível tem me auxiliado muito; ampliando meu olhar acerca dos casos e trazendo segurança diante dos desafios e dificuldades da prática clínica. Recomendo muito o trabalho dela!",
   },
   {
     nome: "Veronica Sued",
+    descricao: "Psicóloga",
     foto: "/supervisao/veronica-sued.jpg",
     texto: "As supervisões com a Dra. Larissa me possibilitam trazer novas explorações de hipóteses e manejos sobre os casos discutidos, e tem me ajudado bastante no dia a dia da clínica! Fora a excelente didática que preciso ressaltar aqui, articulando sempre teoria e prática, isso faz toda a diferença! Feliz por participar das supervisões, e que muitos possam ter este privilégio de tê-la como supervisora!",
   },
   {
     nome: "Amanda C. Rodrigues",
+    descricao: "Psicóloga",
     foto: "/supervisao/amanda-c-rodrigues.jpg",
     texto: "Faço supervisão com a Larissa desde 2019, assim que comecei atuar em clínica particular. As supervisões sempre repletas de espontaneidade e conteúdo. Atualmente trabalho com demandas complexas de saúde mental no SUS e através das supervisões e orientações me sinto mais segura, além de ampliar meu olhar para as possibilidades de manejo. Me sinto muito à vontade para relatar os casos clínicos! Excelente profissional, indico para os colegas psis com toda certeza!",
   },
   {
     nome: "Amabili Raniero",
+    descricao: "Psicóloga",
     foto: "/supervisao/amabili-raniero.jpg",
     texto: "Cheguei um pouco resistente ao grupo por ter tido uma experiência anterior desagradável, mas o grupo se mostrou completamente diferente. Você é muito didática e acolhedora. Cada supervisão é uma aula maravilhosa. Agradeço a oportunidade de ter você para orientar meu trabalho no consultório, me sinto muito amparada. Você é muito disponível em todos os sentidos e isso faz total diferença. Parabéns pela profissional que você é, é realmente uma inspiração.",
   },
   {
     nome: "Lidiane Coutinho",
+    descricao: "Psicóloga",
     foto: "/supervisao/lidiane-coutinho.jpg",
     texto: "O processo de supervisão com a professora Larissa é muito construtivo e dinâmico possibilitando ao supervisionado aprimoramento em cada caso da teoria e técnica winnicottiana. Considero uma supervisão muito completa e a professora/supervisora Larissa demonstra domínio e responsabilidade, trazendo reflexões pertinentes para entender o funcionamento dos pacientes nas supervisões.",
   },
   {
     nome: "Maria F. Pitarelo",
+    descricao: "Psicóloga",
     foto: "/supervisao/maria-f-pitarelo.jpg",
     texto: "A supervisão se tornou essencial na minha prática clínica. A Larissa é didática, acolhedora e tem o domínio sobre a teoria de Winnicott. Com o auxílio dela, consigo enxergar a teoria dentro da prática, perceber melhor as minúcias e aprender questões mais complexas referentes à personalidade dos pacientes, ligadas ao processo de amadurecimento, podendo intervir e manejar da forma correta. E por ser em grupo, enriquece ainda mais pois também aprendo com os casos das colegas.",
   },
   {
     nome: "Juliana Lorente",
+    descricao: "Psicóloga",
     foto: "/supervisao/juliana-lorente.jpg",
     texto: "Faço supervisão com a Larissa há aproximadamente 1 ano. Os encontros acontecem tanto em grupo quanto individual e em todos são repletos de conteúdo que embasam meus casos e fazem com que eu consiga colocar luz a cada um deles. Ela é acolhedora e espontânea, o que contribui para a discussão dos casos, sempre com ética e comprometimento.",
   },
   {
     nome: "Vaneila Buaszik",
+    descricao: "Psicóloga",
     foto: "/supervisao/vaneila-buaszik.jpg",
     texto: "A Lari é uma profissional extremamente ética, humana e acessível. Faço parte do grupo de supervisão há mais de um ano e esse espaço enriquece e amplia minha prática clínica. Além disso, por ser uma pessoa muito acolhedora, fico à vontade para compartilhar meu trabalho. Só tenho a agradecer o suporte cuidadoso e as contribuições, especialmente nos casos mais desafiadores.",
   },
   {
     nome: "Fernanda Alberici",
+    descricao: "Psicóloga",
     foto: "/supervisao/fernanda-alberici.jpg",
     texto: "Meu primeiro contato com a Larissa foi através de um curso sobre a Teoria do Amadurecimento Emocional de Winnicott. Depois do curso percebi uma mudança na minha visão da clínica e iniciei supervisão com ela! Sempre atenciosa aos detalhes, tem uma escuta muito sensível e tem me ajudado a amadurecer como terapeuta. Disponibiliza materiais complementando o que orienta em supervisão e não tenho dúvidas de como tenho evoluído com sua ajuda!",
   },
   {
     nome: "Pâmela Nakagawa",
+    descricao: "Psicóloga",
     foto: "/supervisao/pamela-nakagawa.jpg",
     texto: "Sou psicóloga clínica há quase dois anos e nesse curto percurso sempre achei necessário ter supervisão! Faço supervisão com a Larissa desde março de 2023 e me surpreendeu positivamente como ela une a teoria com a prática clínica nos ajudando a pensar no melhor caminho para nós e para o paciente. Com a supervisão me sinto acolhida e segura para trazer dúvidas, anseios e inseguranças, que são normais nesse começo! A Larissa é uma excelente supervisora e muito competente naquilo que faz!",
   },
