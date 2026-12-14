@@ -105,6 +105,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/gabriela-de-deus-nunes.jpg",
     texto: "A supervisão tem sido um espaço tão importante no meu percurso na clínica!\n\nSaio de cada encontro com novas reflexões, aprendizados e, principalmente, com um olhar mais sensível e aprofundado sobre aquilo que acontece no processo terapêutico. É muito especial poder contar com uma supervisora tão competente teoricamente e com prática de anos, que nos ajuda a sustentar as dúvidas, construir possibilidades e novos caminhos diante dos desafios da clínica.\n\nSou muito grata por essa troca e por tudo que esse espaço tem contribuído para minha prática!",
   },
+  {
+    nome: "Patrícia Leite",
+    descricao: "Psicóloga",
+    foto: "/supervisao/patricia-leite.jpg",
+    texto: "Uma profissional brilhante, ética, acessível e acolhedora. Além da sua formação impecável e domínio teórico (mestrado, doutorado, docência na pós-graduação em Psicanálise Winnicottiana), ela conduz os encontros de supervisão clínica com muita humildade, leveza e bom humor. Foi uma presença fundamental na minha transição de carreira para a psicologia e fazer supervisão com ela transformou minha segurança na prática clínica. Sou muito grata a Larissa Ponce por toda a troca! Recomendo de olhos fechados para quem procura uma psicóloga e supervisora comprometida.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
