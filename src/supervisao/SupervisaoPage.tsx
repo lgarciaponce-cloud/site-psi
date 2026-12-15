@@ -123,6 +123,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/fernanda-valentim.jpg",
     texto: "Há mais de um ano que tenho supervisões com a Larissa. Particularmente e profissionalmente falando, as supervisões com ela vão muito além da base dos conceitos teóricos e clínicos, existe um espaço verdadeiro e seguro para a troca entre pares, acolhimento e um olhar cuidadoso não só para os casos que apresentamos, mas também com os próprios profissionais.",
   },
+  {
+    nome: "Lara Praxedes Brandão",
+    descricao: "Psicóloga",
+    foto: "/supervisao/lara-praxedes-brandao.jpg",
+    texto: "Conheci a Larissa durante a pós-graduação em Psicanálise Winnicottiana da PUC-PR e me encantei com sua forma de transmitir a psicanálise winnicottiana. Foi a partir dessa experiência que comecei a fazer supervisão com ela e sinto que tanto minha clínica quanto minha escuta se transformaram.\n\nA supervisão tem me possibilitado construir uma prática mais sensível, sustentada teórica e eticamente, além de me convidar a estar cada vez mais atenta às nuances e particularidades de cada caso. Tem sido uma experiência muito enriquecedora, que contribui não apenas para ampliar meus conhecimentos, mas também para me sentir uma profissional mais segura e preparada.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
