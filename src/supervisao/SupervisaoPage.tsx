@@ -122,6 +122,11 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     descricao: "Psicóloga e Mestre em Psicologia Clínica e da Saúde",
     foto: "/supervisao/fernanda-valentim.jpg",
     texto: "Há mais de um ano que tenho supervisões com a Larissa. Particularmente e profissionalmente falando, as supervisões com ela vão muito além da base dos conceitos teóricos e clínicos, existe um espaço verdadeiro e seguro para a troca entre pares, acolhimento e um olhar cuidadoso não só para os casos que apresentamos, mas também com os próprios profissionais.",
+  },  {
+    nome: "Sarah Pontes",
+    descricao: "Psicóloga, Pós-graduada em Psicoterapia Psicanalítica Contemporânea",
+    foto: "/supervisao/sarah-pontes.jpg",
+    texto: "Conheci a Larissa através da Pós-graduação e me identifiquei com o jeito espontâneo e leve dela nas aulas e nas supervisões, iniciar a supervisão em grupo à parte foi o melhor passo que eu dei em 2026 no quesito profissional, isso porque consigo enxergar o caso clínico para além da abordagem apenas. O que a Larissa proporciona vai de um olhar teórico a um olhar humanizado e empático, com certeza fez toda a diferença na minha carreira!!!",
   },
 ];
 
