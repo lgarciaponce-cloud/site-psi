@@ -117,6 +117,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/sheyla-caroline.jpg",
     texto: "Tenho adorado a experiência de supervisão em grupo com a Larissa.\n\nEla reúne conhecimento teórico, sensibilidade clínica e um manejo muito cuidadoso, tudo isso com leveza e bom humor. Recomendo.",
   },
+  {
+    nome: "Fernanda Valentim",
+    descricao: "Psicóloga e Mestre em Psicologia Clínica e da Saúde",
+    foto: "/supervisao/fernanda-valentim.jpg",
+    texto: "Há mais de um ano que tenho supervisões com a Larissa. Particularmente e profissionalmente falando, as supervisões com ela vão muito além da base dos conceitos teóricos e clínicos, existe um espaço verdadeiro e seguro para a troca entre pares, acolhimento e um olhar cuidadoso não só para os casos que apresentamos, mas também com os próprios profissionais.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
