@@ -76,12 +76,6 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     texto: "A supervisão se tornou essencial na minha prática clínica. A Larissa é didática, acolhedora e tem o domínio sobre a teoria de Winnicott. Com o auxílio dela, consigo enxergar a teoria dentro da prática, perceber melhor as minúcias e aprender questões mais complexas referentes à personalidade dos pacientes, ligadas ao processo de amadurecimento, podendo intervir e manejar da forma correta. E por ser em grupo, enriquece ainda mais pois também aprendo com os casos das colegas.",
   },
   {
-    nome: "Juliana Lorente",
-    descricao: "Psicóloga",
-    foto: "/supervisao/juliana-lorente.jpg",
-    texto: "Faço supervisão com a Larissa há aproximadamente 1 ano. Os encontros acontecem tanto em grupo quanto individual e em todos são repletos de conteúdo que embasam meus casos e fazem com que eu consiga colocar luz a cada um deles. Ela é acolhedora e espontânea, o que contribui para a discussão dos casos, sempre com ética e comprometimento.",
-  },
-  {
     nome: "Vaneila Buaszik",
     descricao: "Psicóloga",
     foto: "/supervisao/vaneila-buaszik.jpg",
