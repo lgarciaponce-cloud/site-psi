@@ -128,6 +128,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/lara-praxedes-brandao.jpg",
     texto: "Conheci a Larissa durante a pós-graduação em Psicanálise Winnicottiana da PUC-PR e me encantei com sua forma de transmitir a psicanálise winnicottiana. Foi a partir dessa experiência que comecei a fazer supervisão com ela e sinto que tanto minha clínica quanto minha escuta se transformaram.\n\nA supervisão tem me possibilitado construir uma prática mais sensível, sustentada teórica e eticamente, além de me convidar a estar cada vez mais atenta às nuances e particularidades de cada caso. Tem sido uma experiência muito enriquecedora, que contribui não apenas para ampliar meus conhecimentos, mas também para me sentir uma profissional mais segura e preparada.",
   },
+  {
+    nome: "Karine Medeiros",
+    descricao: "Psicóloga",
+    foto: "/supervisao/karine-medeiros.jpg",
+    texto: "Conheci a Larissa como professora, em cursos e disciplinas de pós-graduação, acompanhei seu trabalho por um tempo antes de iniciar a supervisão com ela.\n\nTenho encontrado nesse espaço um lugar de elaboração e construção do pensamento clínico. Muitas vezes, chego à supervisão angustiada e saio com o olhar mais esclarecido sobre as dificuldades que atravessam cada caso e os caminhos possíveis para a condução. Admiro muito a maneira humana e cuidadosa com que a Larissa conduz as supervisões, além de sua escuta e olhar clínico, sempre tão aguçados.\n\nNa supervisão em grupo, a troca e a possibilidade de acompanhar os casos dos pares também ampliam nossa escuta e contribuem neste processo de construção e tecer da clínica.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
