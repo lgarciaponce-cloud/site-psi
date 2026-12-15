@@ -111,6 +111,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/patricia-leite.jpg",
     texto: "Uma profissional brilhante, ética, acessível e acolhedora. Além da sua formação impecável e domínio teórico (mestrado, doutorado, docência na pós-graduação em Psicanálise Winnicottiana), ela conduz os encontros de supervisão clínica com muita humildade, leveza e bom humor. Foi uma presença fundamental na minha transição de carreira para a psicologia e fazer supervisão com ela transformou minha segurança na prática clínica. Sou muito grata a Larissa Ponce por toda a troca! Recomendo de olhos fechados para quem procura uma psicóloga e supervisora comprometida.",
   },
+  {
+    nome: "Sheyla Caroline",
+    descricao: "Psicóloga",
+    foto: "/supervisao/sheyla-caroline.jpg",
+    texto: "Tenho adorado a experiência de supervisão em grupo com a Larissa.\n\nEla reúne conhecimento teórico, sensibilidade clínica e um manejo muito cuidadoso, tudo isso com leveza e bom humor. Recomendo.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
