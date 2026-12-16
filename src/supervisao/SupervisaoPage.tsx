@@ -140,6 +140,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/amanda-carolina-moralez.jpg",
     texto: "Participar da supervisão clínica em grupo com a psicóloga Larissa tem sido uma experiência muito enriquecedora para minha prática profissional. Além da escuta cuidadosa e das contribuições da Larissa na discussão e condução dos casos, considero especialmente valiosa a possibilidade de compartilhar experiências, perspectivas e reflexões com outros psicólogos.\n\nAs trocas que acontecem no grupo ampliam nosso olhar sobre os casos, possibilitam novas leituras e nos ajudam a construir caminhos para a condução clínica. Acredito que a supervisão é um espaço fundamental para o desenvolvimento contínuo do psicólogo, tanto pelo aprofundamento teórico e clínico quanto pela oportunidade de sustentar nossas dúvidas e inquietações diante da complexidade da prática.\n\nTem sido um espaço de muito aprendizado, reflexão e crescimento profissional.",
   },
+  {
+    nome: "Fernanda Tavares",
+    descricao: "Psicóloga",
+    foto: "/supervisao/fernanda-tavares.jpg",
+    texto: "Falar da minha supervisão e da minha supervisora me emociona.\n\nPassei por algumas experiências com supervisão e me sentia frustrada, pois não me sentia vista em meus valores, compreendida em minhas escolhas e acolhida com cuidado.\n\nA Lari, pelo contrário, sempre respeitou minhas decisões, sempre pontuou seu ponto de vista com respeito e, o mais importante, sempre, sempre, sempre trabalhou com muito carinho.\n\nQuando iniciei, me surpreendi com o quanto ela nunca se importou com o tempo cronológico de supervisão. O que sempre importou para ela, em primeiro lugar, é ter a certeza de que compreendemos o que ela queria passar.\n\nMe sinto extremamente acolhida e respeitada.\n\nSou muito grata à Lari e ao quanto a supervisão dela me faz crescer como psi.\n\nMinha clínica é desafiadora. Atendo, em sua grande maioria, pessoas com transtornos psiquiátricos que os levam a angústias impensáveis. A Lari me ajuda a ter colo para acolher, escuta sensível para escutar e pulso para frear o que se faz necessário.\n\nObrigada de todo meu coração, Lari.\n\nAlém de uma supervisora incrível, você é um ser humano fantástico.\n\nTenho crescido e aprendido muito com você.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
