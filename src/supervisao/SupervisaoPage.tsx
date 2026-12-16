@@ -34,6 +34,12 @@ export const FAQ: { q: string; a: string }[] = [
 // Instagram (@larissaponcepsi), com correção apenas de erros de digitação.
 const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: string }[] = [
   {
+    nome: "Fernanda Tavares",
+    descricao: "Psicóloga",
+    foto: "/supervisao/fernanda-tavares.jpg",
+    texto: "Falar da minha supervisão e da minha supervisora me emociona.\n\nPassei por algumas experiências com supervisão e me sentia frustrada, pois não me sentia vista em meus valores, compreendida em minhas escolhas e acolhida com cuidado.\n\nA Lari, pelo contrário, sempre respeitou minhas decisões, sempre pontuou seu ponto de vista com respeito e, o mais importante, sempre, sempre, sempre trabalhou com muito carinho.\n\nQuando iniciei, me surpreendi com o quanto ela nunca se importou com o tempo cronológico de supervisão. O que sempre importou para ela, em primeiro lugar, é ter a certeza de que compreendemos o que ela queria passar.\n\nMe sinto extremamente acolhida e respeitada.\n\nSou muito grata à Lari e ao quanto a supervisão dela me faz crescer como psi.\n\nMinha clínica é desafiadora. Atendo, em sua grande maioria, pessoas com transtornos psiquiátricos que os levam a angústias impensáveis. A Lari me ajuda a ter colo para acolher, escuta sensível para escutar e pulso para frear o que se faz necessário.\n\nObrigada de todo meu coração, Lari.\n\nAlém de uma supervisora incrível, você é um ser humano fantástico.\n\nTenho crescido e aprendido muito com você.",
+  },
+  {
     nome: "Amanda Lívia",
     descricao: "Psicóloga",
     foto: "/supervisao/amanda-livia.jpg",
@@ -62,12 +68,6 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     descricao: "Psicóloga",
     foto: "/supervisao/amabili-raniero.jpg",
     texto: "Cheguei um pouco resistente ao grupo por ter tido uma experiência anterior desagradável, mas o grupo se mostrou completamente diferente. Você é muito didática e acolhedora. Cada supervisão é uma aula maravilhosa. Agradeço a oportunidade de ter você para orientar meu trabalho no consultório, me sinto muito amparada. Você é muito disponível em todos os sentidos e isso faz total diferença. Parabéns pela profissional que você é, é realmente uma inspiração.",
-  },
-  {
-    nome: "Lidiane Coutinho",
-    descricao: "Psicóloga",
-    foto: "/supervisao/lidiane-coutinho.jpg",
-    texto: "O processo de supervisão com a professora Larissa é muito construtivo e dinâmico possibilitando ao supervisionado aprimoramento em cada caso da teoria e técnica winnicottiana. Considero uma supervisão muito completa e a professora/supervisora Larissa demonstra domínio e responsabilidade, trazendo reflexões pertinentes para entender o funcionamento dos pacientes nas supervisões.",
   },
   {
     nome: "Maria F. Pitarelo",
@@ -139,12 +139,6 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     descricao: "Psicóloga",
     foto: "/supervisao/amanda-carolina-moralez.jpg",
     texto: "Participar da supervisão clínica em grupo com a psicóloga Larissa tem sido uma experiência muito enriquecedora para minha prática profissional. Além da escuta cuidadosa e das contribuições da Larissa na discussão e condução dos casos, considero especialmente valiosa a possibilidade de compartilhar experiências, perspectivas e reflexões com outros psicólogos.\n\nAs trocas que acontecem no grupo ampliam nosso olhar sobre os casos, possibilitam novas leituras e nos ajudam a construir caminhos para a condução clínica. Acredito que a supervisão é um espaço fundamental para o desenvolvimento contínuo do psicólogo, tanto pelo aprofundamento teórico e clínico quanto pela oportunidade de sustentar nossas dúvidas e inquietações diante da complexidade da prática.\n\nTem sido um espaço de muito aprendizado, reflexão e crescimento profissional.",
-  },
-  {
-    nome: "Fernanda Tavares",
-    descricao: "Psicóloga",
-    foto: "/supervisao/fernanda-tavares.jpg",
-    texto: "Falar da minha supervisão e da minha supervisora me emociona.\n\nPassei por algumas experiências com supervisão e me sentia frustrada, pois não me sentia vista em meus valores, compreendida em minhas escolhas e acolhida com cuidado.\n\nA Lari, pelo contrário, sempre respeitou minhas decisões, sempre pontuou seu ponto de vista com respeito e, o mais importante, sempre, sempre, sempre trabalhou com muito carinho.\n\nQuando iniciei, me surpreendi com o quanto ela nunca se importou com o tempo cronológico de supervisão. O que sempre importou para ela, em primeiro lugar, é ter a certeza de que compreendemos o que ela queria passar.\n\nMe sinto extremamente acolhida e respeitada.\n\nSou muito grata à Lari e ao quanto a supervisão dela me faz crescer como psi.\n\nMinha clínica é desafiadora. Atendo, em sua grande maioria, pessoas com transtornos psiquiátricos que os levam a angústias impensáveis. A Lari me ajuda a ter colo para acolher, escuta sensível para escutar e pulso para frear o que se faz necessário.\n\nObrigada de todo meu coração, Lari.\n\nAlém de uma supervisora incrível, você é um ser humano fantástico.\n\nTenho crescido e aprendido muito com você.",
   },
 ];
 
