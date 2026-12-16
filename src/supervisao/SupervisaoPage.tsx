@@ -58,12 +58,6 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     texto: "As supervisões com a Dra. Larissa me possibilitam trazer novas explorações de hipóteses e manejos sobre os casos discutidos, e tem me ajudado bastante no dia a dia da clínica! Fora a excelente didática que preciso ressaltar aqui, articulando sempre teoria e prática, isso faz toda a diferença! Feliz por participar das supervisões, e que muitos possam ter este privilégio de tê-la como supervisora!",
   },
   {
-    nome: "Amanda C. Rodrigues",
-    descricao: "Psicóloga",
-    foto: "/supervisao/amanda-c-rodrigues.jpg",
-    texto: "Faço supervisão com a Larissa desde 2019, assim que comecei atuar em clínica particular. As supervisões sempre repletas de espontaneidade e conteúdo. Atualmente trabalho com demandas complexas de saúde mental no SUS e através das supervisões e orientações me sinto mais segura, além de ampliar meu olhar para as possibilidades de manejo. Me sinto muito à vontade para relatar os casos clínicos! Excelente profissional, indico para os colegas psis com toda certeza!",
-  },
-  {
     nome: "Amabili Raniero",
     descricao: "Psicóloga",
     foto: "/supervisao/amabili-raniero.jpg",
