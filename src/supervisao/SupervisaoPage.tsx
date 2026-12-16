@@ -134,6 +134,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/karine-medeiros.jpg",
     texto: "Conheci a Larissa como professora, em cursos e disciplinas de pós-graduação, acompanhei seu trabalho por um tempo antes de iniciar a supervisão com ela.\n\nTenho encontrado nesse espaço um lugar de elaboração e construção do pensamento clínico. Muitas vezes, chego à supervisão angustiada e saio com o olhar mais esclarecido sobre as dificuldades que atravessam cada caso e os caminhos possíveis para a condução. Admiro muito a maneira humana e cuidadosa com que a Larissa conduz as supervisões, além de sua escuta e olhar clínico, sempre tão aguçados.\n\nNa supervisão em grupo, a troca e a possibilidade de acompanhar os casos dos pares também ampliam nossa escuta e contribuem neste processo de construção e tecer da clínica.",
   },
+  {
+    nome: "Amanda Carolina Moralez",
+    descricao: "Psicóloga",
+    foto: "/supervisao/amanda-carolina-moralez.jpg",
+    texto: "Participar da supervisão clínica em grupo com a psicóloga Larissa tem sido uma experiência muito enriquecedora para minha prática profissional. Além da escuta cuidadosa e das contribuições da Larissa na discussão e condução dos casos, considero especialmente valiosa a possibilidade de compartilhar experiências, perspectivas e reflexões com outros psicólogos.\n\nAs trocas que acontecem no grupo ampliam nosso olhar sobre os casos, possibilitam novas leituras e nos ajudam a construir caminhos para a condução clínica. Acredito que a supervisão é um espaço fundamental para o desenvolvimento contínuo do psicólogo, tanto pelo aprofundamento teórico e clínico quanto pela oportunidade de sustentar nossas dúvidas e inquietações diante da complexidade da prática.\n\nTem sido um espaço de muito aprendizado, reflexão e crescimento profissional.",
+  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
