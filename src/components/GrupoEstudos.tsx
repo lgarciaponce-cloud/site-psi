@@ -1,6 +1,6 @@
 import React from "react";
 import { EditableImage } from "./EditableImage";
-import { Calendar, Clock, Video, Sparkles, MessageCircle } from "lucide-react";
+import { BookOpen, Clock, MessageCircle } from "lucide-react";
 import grupoEstudosImg from "../assets/images/grupo_de_estudos.jpg";
 
 export const GrupoEstudos: React.FC = () => {
@@ -50,74 +50,77 @@ export const GrupoEstudos: React.FC = () => {
           </p>
         </div>
 
-        {/* Informações e Cronograma */}
+        {/* Conteúdo e funcionamento */}
         <div className="bg-[#c5e6e8]/20 p-6 sm:p-8 rounded-[16px] border border-[#badbde] mb-8">
           <h3 className="text-xl font-bold text-[#8b4a7a] mb-4 flex items-center gap-2">
-            <Calendar className="w-5 h-5 text-[#8b4a7a]" />
-            CRONOGRAMA E FUNCIONAMENTO
+            <BookOpen className="w-5 h-5 text-[#8b4a7a]" />
+            CONTEÚDO E FUNCIONAMENTO
           </h3>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6 text-sm">
+          <div className="mb-6 text-sm">
             <div className="bg-white p-4 rounded-xl border border-[#badbde]/50 flex items-start gap-3">
               <Clock className="w-5 h-5 text-[#8b4a7a] shrink-0 mt-0.5" />
               <div>
                 <p className="font-semibold text-[#8b4a7a]">Formato e Duração</p>
-                <p className="text-[#333333]/80">8 aulas quinzenais, com duração de 1h30 cada.</p>
-              </div>
-            </div>
-
-            <div className="bg-white p-4 rounded-xl border border-[#badbde]/50 flex items-start gap-3">
-              <Calendar className="w-5 h-5 text-[#8b4a7a] shrink-0 mt-0.5" />
-              <div>
-                <p className="font-semibold text-[#8b4a7a]">Horário e Início</p>
-                <p className="text-[#333333]/80">Quartas das 20h às 21:30 | Data de início: 22/07/2026</p>
+                <p className="text-[#333333]/80">8 aulas gravadas, com duração de 1h30 cada.</p>
               </div>
             </div>
           </div>
 
-          {/* ATENÇÃO box */}
+          {/* Aviso: aulas disponíveis para aquisição */}
           <div className="bg-[#d228a7]/10 border-l-4 border-[#d228a7] p-4 rounded-r-xl mb-6 text-sm text-[#333333] space-y-1">
             <p className="font-bold text-[#8b4a7a] flex items-center gap-2">
               <span>ATENÇÃO:</span>
             </p>
-            <p>🎥 Todos os encontros são gravados e ficam disponíveis mesmo após a transmissão ao vivo.</p>
+            <p>
+              🎥 As aulas do curso estão gravadas e podem ser adquiridas pelo{" "}
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-[#8b4a7a] underline hover:text-[#d228a7]"
+              >
+                WhatsApp (44) 99820-0082
+              </a>
+              .
+            </p>
             <p>⏳ Você estuda no seu tempo, no seu ritmo!</p>
           </div>
 
           <div className="space-y-4">
             <h4 className="font-bold text-[#8b4a7a] text-lg border-b border-[#badbde] pb-2">
-              Módulo 1
+              Aulas
             </h4>
             
             <div className="space-y-3 text-sm">
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 1 – 22/07/2026:</span> Fundamentos da Psicodinâmica e da Teoria do Amadurecimento de Winnicott
+                <span className="font-semibold text-[#8b4a7a]">Aula 1:</span> Fundamentos da Psicodinâmica e da Teoria do Amadurecimento de Winnicott
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 2 – 05/08/2026:</span> Construindo o pensamento clínico: fundamentos para o diagnóstico e o manejo das psicopatologias – Parte I
+                <span className="font-semibold text-[#8b4a7a]">Aula 2:</span> Construindo o pensamento clínico: fundamentos para o diagnóstico e o manejo das psicopatologias – Parte I
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 3 – 19/08/2026:</span> Construindo o pensamento clínico: fundamentos para o diagnóstico e o manejo das psicopatologias – Parte II
+                <span className="font-semibold text-[#8b4a7a]">Aula 3:</span> Construindo o pensamento clínico: fundamentos para o diagnóstico e o manejo das psicopatologias – Parte II
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 4 – 02/09/2026:</span> Esquizoidia, autismo, esquizofrenia, transtornos dissociativos e estados psicóticos
+                <span className="font-semibold text-[#8b4a7a]">Aula 4:</span> Esquizoidia, autismo, esquizofrenia, transtornos dissociativos e estados psicóticos
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 5 – 16/09/2026:</span> Falso self e transtorno de personalidade dependente
+                <span className="font-semibold text-[#8b4a7a]">Aula 5:</span> Falso self e transtorno de personalidade dependente
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 6 – 30/09/2026:</span> Organização borderline: o transtorno, o nível de organização de personalidade, e os 2 tipos clínicos: personalidade esquizoide e personalidade "como se"
+                <span className="font-semibold text-[#8b4a7a]">Aula 6:</span> Organização borderline: o transtorno, o nível de organização de personalidade, e os 2 tipos clínicos: personalidade esquizoide e personalidade "como se"
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 7 – 14/10/2026:</span> Transtornos afetivos parte 1 – Paranoia e depressão reativa
+                <span className="font-semibold text-[#8b4a7a]">Aula 7:</span> Transtornos afetivos parte 1 – Paranoia e depressão reativa
               </div>
               <div className="bg-white p-3.5 rounded-lg border border-[#badbde]/50">
-                <span className="font-semibold text-[#8b4a7a]">Aula 8 – 28/10/2026:</span> Transtornos afetivos parte 2 – Transtorno bipolar, depressão psicótica e melancolia
+                <span className="font-semibold text-[#8b4a7a]">Aula 8:</span> Transtornos afetivos parte 2 – Transtorno bipolar, depressão psicótica e melancolia
               </div>
             </div>
 
-            <p className="text-xs sm:text-sm text-[#333333]/80 italic mt-4 bg-white/60 p-3 rounded-lg border border-[#badbde]">
-              Com a conclusão deste módulo serão abertas as inscrições para o Módulo 2, que dará prosseguimento ao percurso formativo. Informações sobre conteúdo, calendário e condições serão divulgadas oportunamente aos participantes.
+            <p className="text-sm text-[#333333] mt-4 bg-white/60 p-3 rounded-lg border border-[#badbde]">
+              <strong className="text-[#d228a7]">Módulo 2 em 2027:</strong> o Grupo de Estudos dará prosseguimento ao percurso formativo, e as informações sobre conteúdo, calendário e condições serão divulgadas oportunamente.
             </p>
           </div>
         </div>
@@ -137,7 +140,7 @@ export const GrupoEstudos: React.FC = () => {
             className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#d228a7] text-white text-base font-bold shadow-md hover:bg-[#b01e85] hover:scale-105 active:scale-95 transition-all duration-300 w-full sm:w-auto"
           >
             <MessageCircle className="w-5 h-5" />
-            <span>INSCREVA-SE</span>
+            <span>Adquira já</span>
           </a>
         </div>
       </div>
