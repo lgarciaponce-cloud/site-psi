@@ -118,6 +118,10 @@ export const GrupoEstudos: React.FC = () => {
                 <span className="font-semibold text-[#8b4a7a]">Aula 8:</span> Transtornos afetivos parte 2 – Transtorno bipolar, depressão psicótica e melancolia
               </div>
             </div>
+
+            <p className="text-sm text-[#333333] mt-4 bg-white/60 p-3 rounded-lg border border-[#badbde]">
+              <strong className="text-[#d228a7]">Módulo 2 em 2027:</strong> o Grupo de Estudos dará prosseguimento ao percurso formativo, e as informações sobre conteúdo, calendário e condições serão divulgadas oportunamente.
+            </p>
           </div>
         </div>
 
