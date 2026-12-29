@@ -180,7 +180,7 @@ export default function CursoPage() {
               Perguntas
             </a>
             <a href="/artigos/" className="hidden md:inline text-sm font-medium text-[#8b4a7a] hover:text-[#d228a7]">
-              Artigos
+              Artigos e Publicações
             </a>
             <a
               href="/"

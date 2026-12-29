@@ -1,15 +1,14 @@
 import React, { useState, useEffect } from "react";
-import { LINKS, PUBLICATIONS } from "../data";
+import { LINKS } from "../data";
 import {
   BookOpen,
-  ExternalLink,
   Maximize2,
   X,
   ZoomIn,
-  ZoomOut,
-  Award
+  ZoomOut
 } from "lucide-react";
 import { EditableImage } from "./EditableImage";
+import PublicacoesLista from "./PublicacoesLista";
 import escrevendoImg from "../assets/images/larissa_escrevendo_publicacoes_1788871569572.jpg";
 
 import { useImageManager } from "../context/ImageContext";
@@ -132,62 +131,7 @@ export const Publicacoes: React.FC = () => {
 
         {/* Abaixo da imagem: Lista completa de Publicações */}
         <div className="mb-10">
-          <ol className="space-y-4 md:space-y-5">
-            {PUBLICATIONS.map((pub, idx) => {
-              const isLivroAutoral = pub.year === "2015";
-              return (
-                <li
-                  key={idx}
-                  className={`flex items-start gap-3 sm:gap-4 p-4 rounded-[12px] border transition-colors ${
-                    isLivroAutoral
-                      ? "bg-[#ffffff] border-[#d228a7]/40 shadow-xs ring-1 ring-[#d228a7]/10"
-                      : "bg-[#fcf9fb] hover:bg-[#f8f1f6] border-[#e8b4ca]/40"
-                  }`}
-                >
-                  <div className="flex flex-col items-center shrink-0">
-                    <span className="px-2.5 py-1 bg-[#ffffff] border border-[#d228a7]/30 rounded-[8px] text-center font-bold text-[#8b4a7a] text-xs sm:text-sm shadow-2xs">
-                      {pub.year}
-                    </span>
-                    {isLivroAutoral && (
-                      <span className="mt-1 text-[10px] uppercase font-bold text-[#d228a7] bg-[#fbf0f8] px-1.5 py-0.5 rounded-full">
-                        Livro
-                      </span>
-                    )}
-                  </div>
-                  <p className="body-text text-sm sm:text-base leading-relaxed text-[#333333]">
-                    {pub.text}
-                    <cite className="not-italic font-semibold text-[#8b4a7a]">
-                      {pub.citation}
-                    </cite>
-                    {pub.postText}
-                  </p>
-                </li>
-              );
-            })}
-          </ol>
-
-          {/* Cartão de Acesso ao Currículo Lattes */}
-          <div className="mt-8 p-5 rounded-[16px] bg-[#badbde]/30 border border-[#badbde] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div>
-              <div className="flex items-center gap-1.5 font-semibold text-[#8b4a7a] text-sm sm:text-base">
-                <Award className="w-4 h-4 text-[#d228a7]" />
-                <span>Produção Acadêmica e Científica</span>
-              </div>
-              <p className="text-xs sm:text-sm text-[#555555] mt-0.5">
-                Consulte a relação completa de bancas, congressos e artigos no CNPq.
-              </p>
-            </div>
-
-            <a
-              href={LINKS.lattes}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary shrink-0 whitespace-nowrap text-sm"
-            >
-              <ExternalLink className="w-4 h-4" aria-hidden="true" />
-              <span>Currículo Lattes</span>
-            </a>
-          </div>
+          <PublicacoesLista />
         </div>
 
 

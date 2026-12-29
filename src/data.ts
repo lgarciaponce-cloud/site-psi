@@ -1,8 +1,14 @@
+export interface PublicationLink {
+  label: string;
+  href: string;
+}
+
 export interface Publication {
   year: string;
   text: string;
   citation: string;
   postText?: string;
+  links?: PublicationLink[];
 }
 
 export interface Testimonial {
@@ -34,24 +40,43 @@ export const LINKS = {
   photoCasinha: "/casinha.jpg"
 };
 
+const BIBLIOTECA_SENADO = "https://www6g.senado.gov.br/institucional/biblioteca/arquivo-sumario-publicacao/A/10447";
+const ACERVO_WINNICOTTIZANDO = "https://winnicottizando.com/acervo/autor/larissa-garcia-ponce/";
+
+export const ACERVOS: PublicationLink[] = [
+  { label: "Biblioteca do Senado Federal", href: BIBLIOTECA_SENADO },
+  { label: "Acervo Winnicottizando", href: ACERVO_WINNICOTTIZANDO },
+  { label: "OASISBR / IBICT (Autora)", href: "https://oasisbr.ibict.br/vufind/Author/Home?author=Ponce%2C+Larissa+Garcia" }
+];
+
 export const PUBLICATIONS: Publication[] = [
   {
     year: "2020",
     text: "Artigo sobre a perspectiva de D. Winnicott sobre a Pulsão de Morte na coletânea da Revista do Instituto Psicologia em Foco: ",
     citation: "Pulsão de Morte: 100 anos depois de Freud",
-    postText: "."
+    postText: ".",
+    links: [
+      { label: "Ler Revista completa", href: "http://institutopsicologiaemfoco.com.br/textos/freud-100-anos-depois.html" },
+      { label: "Artigo completo de Larissa Ponce", href: "/publicacoes/pulsao-de-morte-winnicott-larissa-garcia-ponce.pdf" }
+    ]
   },
   {
     year: "2018",
     text: "Coautora no artigo ",
     citation: '"Judicialização das relações sociais versus saúde mental: uma análise psicológica da alienação parental."',
-    postText: ""
+    postText: "",
+    links: [
+      { label: "Acessar o artigo na revista", href: "http://revistapontes.com.br/2018/07/09/judicializacao-das-relacoes-sociais-versus-saude-mental-uma-analise-psicologica-da-alienacao-parental/" }
+    ]
   },
   {
     year: "2017",
     text: "Autora do artigo ",
     citation: '"O caso Maura: o uso de mediadores dialógicos no cenário analítico"',
-    postText: ", na Revista Cadernos de Psicanálise do Círculo Psicanalítico do Rio de Janeiro."
+    postText: ", na Revista Cadernos de Psicanálise do Círculo Psicanalítico do Rio de Janeiro.",
+    links: [
+      { label: "Acessar o artigo", href: "https://pepsic.scielo.org/scielo.php?script=sci_arttext&pid=S1413-62952017000200009" }
+    ]
   },
   {
     year: "2016",
@@ -62,8 +87,12 @@ export const PUBLICATIONS: Publication[] = [
   {
     year: "2015",
     text: "Autora do livro ",
-    citation: '"Mães sociais e cuidado infantil institucionalizado: um estudo sobre o imaginário coletivo à luz da teoria de D. W. Winnicott"',
-    postText: " (Editora CRV)."
+    citation: '"Mãe social e cuidado infantil institucionalizado: um estudo sobre o imaginário coletivo à luz da teoria de D. W. Winnicott"',
+    postText: " (Editora CRV).",
+    links: [
+      { label: "Biblioteca do Senado Federal (Sumário)", href: BIBLIOTECA_SENADO },
+      { label: "Acervo Winnicottizando", href: ACERVO_WINNICOTTIZANDO }
+    ]
   },
   {
     year: "2011",
