@@ -48,7 +48,7 @@ export const Header: React.FC = () => {
           {/* Navegação com os botões visíveis lado a lado ou pílulas fluidas no mobile */}
           <nav
             aria-label="Navegação principal"
-            className="flex flex-wrap md:flex-nowrap items-center justify-center md:justify-end gap-1.5 sm:gap-2 md:gap-3 w-full md:w-auto py-0.5"
+            className="flex flex-wrap xl:flex-nowrap items-center justify-center md:justify-end gap-1.5 sm:gap-2 md:gap-3 w-full md:w-auto py-0.5"
           >
             {/* 1. Psicoterapia (link para #psicanalise - Psicanálise Winnicottiana) */}
             <a
@@ -86,13 +86,13 @@ export const Header: React.FC = () => {
               <span>Grupo de Estudos</span>
             </a>
 
-            {/* 5. Artigos (Pílula suave, leva ao índice /artigos/) */}
+            {/* 5. Artigos e Publicações (Pílula suave, leva ao índice /artigos/) */}
             <a
               href="/artigos/"
               className="w-auto inline-flex items-center justify-center gap-1 sm:gap-1.5 md:gap-2 px-3 sm:px-3.5 md:px-4 py-1.5 sm:py-2 rounded-full bg-[#ffffff] text-[#8b4a7a] border border-[#c084b8]/50 text-xs sm:text-[13px] md:text-sm font-medium whitespace-nowrap shadow-xs hover:bg-[#badbde]/40 hover:border-[#d228a7] hover:text-[#d228a7] hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 ease-in-out shrink-0 focus-visible:outline-2 focus-visible:outline-[#d228a7]"
             >
               <FileText className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#c084b8] shrink-0" aria-hidden="true" />
-              <span>Artigos</span>
+              <span>Artigos e Publicações</span>
             </a>
           </nav>
         </div>

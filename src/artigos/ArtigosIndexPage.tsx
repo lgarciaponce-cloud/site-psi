@@ -1,7 +1,8 @@
 import { ArrowLeft } from "lucide-react";
+import PublicacoesLista from "../components/PublicacoesLista";
 import ArtigosLista from "./ArtigosLista";
 
-// Página /artigos/: índice dos artigos do site.
+// Página /artigos/: artigos do site e publicações acadêmicas.
 export default function ArtigosIndexPage() {
   return (
     <div className="antialiased bg-[#f7e9e0] text-[#333333] min-h-screen">
@@ -38,13 +39,26 @@ export default function ArtigosIndexPage() {
 
       <main id="main-content" className="section-padding">
         <div className="max-w-[880px] mx-auto">
-          <h1 className="heading-h2 uppercase tracking-wide text-center">Artigos</h1>
+          <h1 className="heading-h2 uppercase tracking-wide text-center">Artigos e Publicações</h1>
           <div className="w-20 h-1 bg-[#d228a7] mx-auto mt-3 mb-6 rounded-full"></div>
           <p className="body-text text-center max-w-[65ch] mx-auto mb-10">
             Textos de Larissa Garcia Ponce sobre a psicanálise winnicottiana: a Teoria do Amadurecimento
-            Emocional, o diagnóstico e o manejo clínico.
+            Emocional, o diagnóstico e o manejo clínico. A página reúne também seu livro, capítulos e artigos em revistas.
           </p>
-          <ArtigosLista />
+
+          <section aria-labelledby="artigos-heading">
+            <h2 id="artigos-heading" className="heading-h3 mb-5">
+              Artigos do site
+            </h2>
+            <ArtigosLista />
+          </section>
+
+          <section id="publicacoes" className="mt-12 md:mt-16" aria-labelledby="publicacoes-heading">
+            <h2 id="publicacoes-heading" className="heading-h3 mb-5">
+              Publicações
+            </h2>
+            <PublicacoesLista />
+          </section>
         </div>
       </main>
 
