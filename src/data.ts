@@ -72,7 +72,7 @@ export const PUBLICATIONS: Publication[] = [
   {
     year: "2017",
     text: "Autora do artigo ",
-    citation: '"O caso Maura: o uso de mediadores dialógicos no cenário analítico"',
+    citation: '"O caso Maura: o uso de mediadores dialógicos no setting analítico"',
     postText: ", na Revista Cadernos de Psicanálise do Círculo Psicanalítico do Rio de Janeiro.",
     links: [
       { label: "Acessar o artigo", href: "https://pepsic.scielo.org/scielo.php?script=sci_arttext&pid=S1413-62952017000200009" }

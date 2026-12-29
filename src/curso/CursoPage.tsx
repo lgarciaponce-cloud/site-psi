@@ -466,7 +466,7 @@ export default function CursoPage() {
             </li>
             <li className="border-l-4 border-[#d228a7] pl-4">
               <strong className="text-[#8b4a7a]">2017.</strong> “O caso Maura: o uso de mediadores dialógicos no
-              cenário analítico”, artigo publicado na revista <em>Cadernos de Psicanálise</em> do Círculo Psicanalítico
+              setting analítico”, artigo publicado na revista <em>Cadernos de Psicanálise</em> do Círculo Psicanalítico
               do Rio de Janeiro.
             </li>
             <li className="border-l-4 border-[#d228a7] pl-4">
