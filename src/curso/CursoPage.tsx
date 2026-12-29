@@ -485,7 +485,7 @@ export default function CursoPage() {
           <p className="body-text mt-5">
             É autora do livro{" "}
             <em>
-              Mães sociais e cuidado infantil institucionalizado: um estudo sobre o imaginário coletivo à luz da teoria
+              Mãe social e cuidado infantil institucionalizado: um estudo sobre o imaginário coletivo à luz da teoria
               de D. W. Winnicott
             </em>{" "}
             (CRV, 2015). A produção completa está no{" "}
