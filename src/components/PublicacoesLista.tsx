@@ -33,6 +33,11 @@ export default function PublicacoesLista() {
                   <cite className="not-italic font-semibold text-[#8b4a7a]">{pub.citation}</cite>
                   {pub.postText}
                 </p>
+                {pub.errata && (
+                  <p className="mt-2 text-sm text-[#555555] border-l-2 border-[#d228a7] pl-3">
+                    <strong className="text-[#8b4a7a]">Errata:</strong> {pub.errata}
+                  </p>
+                )}
                 {pub.links && (
                   <div className="mt-3 flex flex-wrap gap-2">
                     {pub.links.map((link) => (
