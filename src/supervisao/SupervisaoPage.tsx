@@ -135,12 +135,6 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     foto: "/supervisao/juliana-miranda-de-morais-leite.jpg",
     texto: "Conheci a Lari através de uma especialização em Psicanálise Winnicottiana. Me identifiquei com ela por seu jeito acessível e por todo o conhecimento compartilhado nas aulas. Comecei a participar de um grupo de supervisão coordenado por ela e também já realizei algumas supervisões individuais. Senti que nos casos mais complexos que acompanho, pude contar com seu suporte através de orientações claras de manejo, me ajudando a pensar de forma mais organizada sobre o caso. Recomendo muito a supervisão com ela!",
   },
-  {
-    nome: "Amanda Lívia",
-    descricao: "Psicóloga",
-    foto: "/supervisao/amanda-livia.jpg",
-    texto: "Oi Lari, boa noite! Gostaria de retornar a você sobre o efeito da supervisão com ênfase em Winnicott nos meus atendimentos. O encontro ampliou meu olhar e lançou luz a pontes que necessitavam serem trabalhados na contratransferência, dessa forma, foi possível abrir brechas nas sessões para o espontâneo e o novo surgirem, agradeço! E até a próxima supervisão.",
-  },
 ];
 
 // Stories de supervisionandos (destaque "Supervisão" do Instagram), recortados
@@ -351,8 +345,7 @@ export default function SupervisaoPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {DEPOIMENTOS.map((d) => (
                 <figure key={d.nome} className="bg-[#ffffff] rounded-[12px] border border-[#badbde] p-6 shadow-xs">
-                  <blockquote className="body-text italic whitespace-pre-line">“{d.texto}”</blockquote>
-                  <figcaption className="mt-4 flex items-center gap-3 font-semibold text-[#8b4a7a]">
+                  <figcaption className="mb-4 flex items-center gap-3 font-semibold text-[#8b4a7a]">
                     <img
                       src={d.foto}
                       alt={`Foto de ${d.nome}`}
@@ -367,6 +360,7 @@ export default function SupervisaoPage() {
                       )}
                     </span>
                   </figcaption>
+                  <blockquote className="body-text italic whitespace-pre-line">“{d.texto}”</blockquote>
                 </figure>
               ))}
             </div>
