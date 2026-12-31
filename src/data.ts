@@ -9,6 +9,7 @@ export interface Publication {
   citation: string;
   postText?: string;
   links?: PublicationLink[];
+  errata?: string;
 }
 
 export interface Testimonial {
@@ -49,6 +50,9 @@ export const ACERVOS: PublicationLink[] = [
   { label: "OASISBR / IBICT (Autora)", href: "https://oasisbr.ibict.br/vufind/Author/Home?author=Ponce%2C+Larissa+Garcia" }
 ];
 
+export const ERRATA_PULSAO_DE_MORTE =
+  "no final do primeiro parágrafo da página 7 da revista (página 2 do PDF do artigo), onde se lê “visão winnicottiana”, leia-se “visão freudiana”.";
+
 export const PUBLICATIONS: Publication[] = [
   {
     year: "2020",
@@ -58,7 +62,8 @@ export const PUBLICATIONS: Publication[] = [
     links: [
       { label: "Ler Revista completa", href: "http://institutopsicologiaemfoco.com.br/textos/freud-100-anos-depois.html" },
       { label: "Artigo completo de Larissa Ponce", href: "/publicacoes/pulsao-de-morte-winnicott-larissa-garcia-ponce.pdf" }
-    ]
+    ],
+    errata: ERRATA_PULSAO_DE_MORTE
   },
   {
     year: "2018",

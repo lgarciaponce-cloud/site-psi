@@ -22,6 +22,11 @@ export default function ArtigosLista({ limite, artigos = ARTIGOS }: { limite?: n
               </h3>
               {a.autoria && <p className="text-sm text-[#8b4a7a] mb-2">{a.autoria}</p>}
               <p className="body-text text-sm sm:text-base mb-4">{a.resumo}</p>
+              {a.errata && (
+                <p className="text-sm text-[#555555] border-l-2 border-[#d228a7] pl-3 mb-4">
+                  <strong className="text-[#8b4a7a]">Errata:</strong> {a.errata}
+                </p>
+              )}
               <a
                 href={a.href}
                 {...alvo}
