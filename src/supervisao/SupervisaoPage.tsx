@@ -130,6 +130,12 @@ const DEPOIMENTOS: { nome: string; descricao?: string; foto: string; texto: stri
     texto: "Meu primeiro contato com a Larissa foi através de um curso sobre a Teoria do Amadurecimento Emocional de Winnicott. Depois do curso percebi uma mudança na minha visão da clínica e iniciei supervisão com ela! Sempre atenciosa aos detalhes, tem uma escuta muito sensível e tem me ajudado a amadurecer como terapeuta. Disponibiliza materiais complementando o que orienta em supervisão e não tenho dúvidas de como tenho evoluído com sua ajuda!",
   },
   {
+    nome: "Juliana Miranda de Morais Leite",
+    descricao: "Psicóloga",
+    foto: "/supervisao/juliana-miranda-de-morais-leite.jpg",
+    texto: "Conheci a Lari através de uma especialização em Psicanálise Winnicottiana. Me identifiquei com ela por seu jeito acessível e por todo o conhecimento compartilhado nas aulas. Comecei a participar de um grupo de supervisão coordenado por ela e também já realizei algumas supervisões individuais. Senti que nos casos mais complexos que acompanho, pude contar com seu suporte através de orientações claras de manejo, me ajudando a pensar de forma mais organizada sobre o caso. Recomendo muito a supervisão com ela!",
+  },
+  {
     nome: "Amanda Lívia",
     descricao: "Psicóloga",
     foto: "/supervisao/amanda-livia.jpg",
