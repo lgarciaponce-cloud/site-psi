@@ -7,4 +7,20 @@ Disallow: /wp-content/uploads/
 Disallow: /images/
 Disallow: /media/
 
+# Fotos de quem deu depoimento ficam fora do Google Imagens e das miniaturas da busca
+User-agent: Googlebot-Image
+Disallow: /assets/*_avatar_
+Disallow: /supervisao/
+Disallow: /mikaely_vaz.jpg
+Disallow: /lara_balera.jpg
+Disallow: /fernanda_valentim.jpg
+Disallow: /marcela_sa_rezende.jpg
+Disallow: /janayna_longhi.jpg
+Disallow: /vaneila_buaszik.jpg
+Disallow: /aryane_penteado.jpg
+Disallow: /gina_paula.jpg
+Disallow: /sylvelaine_mendonca.jpg
+Disallow: /adnna_coqui.jpg
+Disallow: /eloisa_dib.jpg
+
 Sitemap: https://www.larissaponce.com.br/sitemap.xml
